@@ -1,16 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Weather App</title>
-</head>
-<body>
+  </head>
+  <body>
+    <header>
+      <form id="search-form">
+        <input type="search" placeholder="Enter city here..." required />
+        <input type="submit" value="Search" />
+      </form>
+      <hr />
+    </header>
+    <main>
+      <div>
+        <h1>New York</h1>
+        <h1>68°</h1>
+        <p>Partly Cloudy</p>
+        <p>H:72° L:55°</p>
+      </div>
+      <div class="main-background">
+        <div>
+          <p>Hourly Forecast</p>
+        </div>
+        <div>
+          <ul>
+            <li>
+              Now <br />
+              ⛅ <br />
+              68°
+            </li>
+            <li>
+              1 PM <br />
+              ⛅ <br />
+              70°
+            </li>
+            <li>
+              2 PM <br />
+              🌞 <br />
+              72°
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
     <footer>
-        Coded by 
-        <a href="https://github.com/justineny" target="_blank">Justine Yglesias</a>
-        , open-sourced on <a href="https://github.com/justineny/My-Weather-App" target="_blank">GitHub</a>
-        , and <a href="https://my-weather-app-5hjz.netlify.app" target="_blank">hosted on Netlify</a>
+      <ul>
+        <li>
+          ☀️ <br />
+          Today
+        </li>
+        <li>🕒<br />
+             Hourly</li>
+        <li>
+          🗓️ <br />
+          7-Day
+        </li>
+        <li>
+          📑 <br />
+          Details
+        </li>
+        <li>
+          🌆 <br />
+          Cities
+        </li>
+        <li>
+          🗺️ <br />
+          Radar
+        </li>
+      </ul>
+
+      <div>
+        Coded by
+        <a href="https://github.com/justineny" target="_blank"
+          >Justine Yglesias</a
+        >
+        , open-sourced on
+        <a href="https://github.com/justineny/My-Weather-App" target="_blank"
+          >GitHub</a
+        >
+        , and
+        <a href="https://my-weather-app-5hjz.netlify.app" target="_blank"
+          >hosted on Netlify</a
+        >
+      </div>
     </footer>
-</body>
+  </body>
 </html>
