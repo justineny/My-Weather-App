@@ -3,7 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/style.css" />
     <title>My Weather App</title>
   </head>
   <body>
@@ -18,6 +21,12 @@
         />
         <input class="form-submit" type="submit" value="Search" />
       </form>
+
+      <div class="date-and-time">
+        <p>Sunday Dec 6</p>
+        <p>12:42</p>
+      </div>
+
     </header>
     <main>
       <div class="main-content">
@@ -31,24 +40,24 @@
       </div>
       <div class="main-background">
         <div>
-          <p>Hourly Forecast</p>
+          <p>Daily Forecast</p>
         </div>
         <div>
-          <ul class="hourly-forecast">
+          <ul class="daily-forecast">
             <li>
-              <span>Now</span>
-              ⛅
-              68°
+              <span class="days">Sun</span>
+              <span class="weather-emoji">⛅</span>
+              <div class="div-temp">68°</div>
             </li>
             <li>
-              <span>1 PM</span>
-              ⛅ 
-              70°
+              <span class="days">Mon</span>
+              <span class="weather-emoji">⛅</span> 
+              <div class="div-temp">70°</div>
             </li>
             <li>
-              <span>2 PM</span>
-              🌞
-              72°
+              <span class="days">Tue</span>
+              <span class="weather-emoji">🌞</span>
+              <div class="div-temp">72°</div>
             </li>
           </ul>
         </div>
@@ -58,27 +67,23 @@
       <ul>
         <li>
           ☀️
-          <span>Today</span>
+          <div>Today</div>
         </li>
         <li>
           🕒
-          <span>Hourly</span>
+          <div>Hourly</div>
         </li>
         <li>
           🗓️
-          <span>7-Day</span>
+          <div>7-Day</div>
         </li>
         <li>
           📑
-          <span>Details</span>
+          <div>Details</div>
         </li>
         <li>
           🌆 
-          <span>Cities</span>
-        </li>
-        <li>
-          🗺️ 
-          <span>Radar</span>
+          <div>Cities</div>
         </li>
       </ul>
 
@@ -98,5 +103,8 @@
       </div>
     </footer>
     </div>
+
+
+    <script src="src/index.js"></script>
   </body>
 </html>

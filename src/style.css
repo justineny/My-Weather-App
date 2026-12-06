@@ -10,15 +10,26 @@ body {
   border-radius: 15px;
 }
 
+header {
+  border-bottom: 1px solid rgb(142, 166, 192);
+  display: flex;
+  justify-content: space-between;
+}
+
+.date-and-time {
+  text-align: center;
+  font-size: 20px;
+}
+
 form {
-  margin: 15px;
+  margin-top: 20px;
+  width: 75%;
 }
 
 .form-search {
   background: rgb(206, 213, 219);
   border-radius: 8px;
   padding: 13px;
-  width: 35%;
   border: #2b3a5b;
 }
 
@@ -31,13 +42,16 @@ form {
 }
 
 .city {
-  font-weight: 200;
+  /* font-family: "DM Sans", sans-serif; */
+  font-size: 36px;
+  font-weight: 500;
 }
 
 .temp {
-  font-size: 88px;
+  /* font-family: "DM Sans", sans-serif; */
+  font-size: 140px;
   margin: 0 auto;
-  font-weight: 400;
+  font-weight: 200;
 }
 
 .main-content {
@@ -48,6 +62,7 @@ form {
 .conditions {
   font-size: 25px;
   margin-bottom: 100px;
+  letter-spacing: 1px;
 }
 
 .conditions span {
@@ -57,40 +72,49 @@ form {
 
 .main-background {
   background: #55638e;
-  border-radius: 20px;
-  padding: 20px;
+  border-radius: 15px;
+  padding: 20px 40px;
   margin: 100px auto;
-  max-width: 400px;
+  max-width: 350px;
   height: 200px;
 }
 
 ul {
   list-style: none;
   display: flex;
-  justify-content: space-around;
   padding: 0;
 }
 
 ul li {
   font-size: 35px;
-  margin: 0 35px;
+  margin: 0 30px;
 }
 
-li span {
-  font-size: 18px;
+.days {
+  font-size: 21px;
+  letter-spacing: 0.5px;
   color: rgb(204, 202, 202);
 }
 
-.credits {
-  text-align: center;
-  padding: 16px;
+.weather-emoji {
+  font-size: 28px;
+}
+
+.div-temp {
+  font-size: 28px;
+  padding: 16px 0 0 0;
 }
 
 footer li {
-  margin: 0 auto;
-  padding: 20px;
-  text-align: center;
+  margin: 0 16px;
+  padding: 5px;
   transition: all 200ms ease-in-out;
+}
+
+footer li div {
+  font-size: 18px;
+  color: rgb(204, 202, 202);
+  padding: 10px 0;
 }
 
 footer li:hover {
@@ -109,9 +133,16 @@ a:hover {
   color: rgb(207, 215, 236);
 }
 
+.credits {
+  padding: 30px 5px 5px 5px;
+  text-align: center;
+}
+
 footer {
   color: white;
   background: #2b3a5b;
-  border: 1px solid #55638e;
-  border-radius: 15px;
+  padding: 0 0 30px 0;
+  border-top: 1px solid #55638e;
+  border-radius: 10px;
+  justify-items: center;
 }
