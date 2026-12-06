@@ -3,107 +3,111 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
     <link rel="stylesheet" href="src/style.css" />
     <title>My Weather App</title>
   </head>
   <body>
     <div class="container">
-    <header>
-      <form id="search-form">
-        <input
-          class="form-search"
-          type="search"
-          placeholder="Enter city here..."
-          required
-        />
-        <input class="form-submit" type="submit" value="Search" />
-      </form>
+      <header>
+        <form id="search-form">
+          <input
+            id="form-search"
+            type="search"
+            placeholder="Enter city here..."
+            required
+          />
+          <input class="form-submit" type="submit" value="Search" />
+        </form>
 
-      <div class="date-and-time">
-        <p>Sunday Dec 6</p>
-        <p>12:42</p>
-      </div>
-
-    </header>
-    <main>
-      <div class="main-content">
-        <h1 class="city">New York</h1>
-        <h1 class="temp">68°</h1>
-
-        <div class="conditions">
-          <p>Partly Cloudy <br />
-            <span>H:72° L:55°</span></p>
+        <div class="date-and-time">
+          <p>Sunday Dec 6</p>
+          <p>12:42</p>
         </div>
-      </div>
-      <div class="main-background">
-        <div>
-          <p>Daily Forecast</p>
-        </div>
-        <div>
-          <ul class="daily-forecast">
-            <li>
-              <span class="days">Sun</span>
-              <span class="weather-emoji">⛅</span>
-              <div class="div-temp">68°</div>
-            </li>
-            <li>
-              <span class="days">Mon</span>
-              <span class="weather-emoji">⛅</span> 
-              <div class="div-temp">70°</div>
-            </li>
-            <li>
-              <span class="days">Tue</span>
-              <span class="weather-emoji">🌞</span>
-              <div class="div-temp">72°</div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </main>
-    <footer>
-      <ul>
-        <li>
-          ☀️
-          <div>Today</div>
-        </li>
-        <li>
-          🕒
-          <div>Hourly</div>
-        </li>
-        <li>
-          🗓️
-          <div>7-Day</div>
-        </li>
-        <li>
-          📑
-          <div>Details</div>
-        </li>
-        <li>
-          🌆 
-          <div>Cities</div>
-        </li>
-      </ul>
+      </header>
+      <main>
+        <div class="main-content">
+          <h1 class="city-h1" id="city">New York</h1>
+          <h1 class="temp" id="temp-h1">68°</h1>
 
-      <div class="credits">
-        Coded by
-        <a href="https://github.com/justineny" target="_blank"
-          >Justine Yglesias</a
-        >
-        , open-sourced on
-        <a href="https://github.com/justineny/My-Weather-App" target="_blank"
-          >GitHub</a
-        >
-        , and
-        <a href="https://my-weather-app-5hjz.netlify.app" target="_blank"
-          >hosted on Netlify</a
-        >
-      </div>
-    </footer>
+          <div class="conditions">
+            <p>
+              Partly Cloudy <br />
+              <span>H:72° L:55°</span>
+            </p>
+          </div>
+        </div>
+        <div class="main-background">
+          <div>
+            <p>Daily Forecast</p>
+          </div>
+          <div>
+            <ul class="daily-forecast">
+              <li>
+                <span class="days">Sun</span>
+                <span class="weather-emoji">⛅</span>
+                <div class="div-temp">68°</div>
+              </li>
+              <li>
+                <span class="days">Mon</span>
+                <span class="weather-emoji">⛅</span>
+                <div class="div-temp">70°</div>
+              </li>
+              <li>
+                <span class="days">Tue</span>
+                <span class="weather-emoji">🌞</span>
+                <div class="div-temp">72°</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <ul>
+          <li>
+            ☀️
+            <div>Today</div>
+          </li>
+          <li>
+            🕒
+            <div>Hourly</div>
+          </li>
+          <li>
+            🗓️
+            <div>7-Day</div>
+          </li>
+          <li>
+            📑
+            <div>Details</div>
+          </li>
+          <li>
+            🌆
+            <div>Cities</div>
+          </li>
+        </ul>
+
+        <div class="credits">
+          Coded by
+          <a href="https://github.com/justineny" target="_blank"
+            >Justine Yglesias</a
+          >
+          , open-sourced on
+          <a href="https://github.com/justineny/My-Weather-App" target="_blank"
+            >GitHub</a
+          >
+          , and
+          <a href="https://my-weather-app-5hjz.netlify.app" target="_blank"
+            >hosted on Netlify</a
+          >
+        </div>
+      </footer>
     </div>
-
 
     <script src="src/index.js"></script>
   </body>
