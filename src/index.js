@@ -1,10 +1,17 @@
+let now = new Date();
+
 function updateWeather(response) {
   let cityName = document.querySelector("#city");
   cityName.innerHTML = response.data.city;
   let mainTemp = document.querySelector("#temp-h1");
   let temperature = response.data.temperature.current;
-  
+  let weatherCondition = document.querySelector("#weather-condition");
+  let windSpeed = document.querySelector("#wind-speed");
+  windSpeed.innerHTML = "wind speed: " + Math.round(response.data.wind.speed);
+
   mainTemp.innerHTML = Math.round(temperature) + "°";
+  console.log(response);
+  weatherCondition.innerHTML = response.data.condition.description;
 }
 
 function searchCity(city) {
@@ -24,3 +31,24 @@ let form = document.querySelector("#search-form");
 form.addEventListener("submit", changeInfo);
 
 searchCity("Seattle");
+
+
+
+
+let dayOfWeek = document.querySelector("#day-of-week");
+let daysOfWeek = ["Sun", "Mon", "Tue", "Wed", "Thur", "Fri", "Sat"];
+dayOfWeek.innerHTML = daysOfWeek[now.getDay()];
+
+let month = document.querySelector("#month");
+let months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+month.innerHTML = months[now.getMonth()];
+
+let day = document.querySelector("#day");
+day.innerHTML = now.getDate();
+
+let hour = document.querySelector("#hour");
+let hours = ["12", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"]
+hour.innerHTML = hours[now.getHours()];
+
+let minute = document.querySelector("#minute");
+minute.innerHTML = now.getMinutes();

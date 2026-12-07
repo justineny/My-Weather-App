@@ -11,6 +11,7 @@ body {
 }
 
 header {
+  padding-bottom: 16px;
   border-bottom: 1px solid rgb(142, 166, 192);
   display: flex;
   justify-content: space-between;
@@ -21,8 +22,12 @@ header {
   font-size: 20px;
 }
 
+.date-and-time p {
+  margin: 0 auto;
+}
+
 form {
-  margin-top: 20px;
+  margin: 0 auto;
   width: 75%;
 }
 
@@ -49,6 +54,7 @@ form {
 .temp {
   font-size: 120px;
   margin: 0 auto;
+  padding-left: 25px;
   font-weight: 200;
 }
 
@@ -63,10 +69,10 @@ form {
   letter-spacing: 1px;
 }
 
-.conditions span {
+.wind-speed {
   color: rgb(204, 202, 202);
   font-size: 20px;
-}
+  }
 
 .main-background {
   background: #55638e;
