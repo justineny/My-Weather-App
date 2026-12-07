@@ -21,20 +21,36 @@
         </form>
 
         <div class="date-and-time">
-          <p><span id="day-of-week"> </span> <span id="month"> </span> <span id="day"> </span></p>
-          <p class="time"><span id="hour"> </span>:<span id="minute"> </span></p>
+          <p>
+            <span id="day-of-week"> </span> <span id="month"> </span>
+            <span id="day"> </span>
+          </p>
+          <p class="time">
+            <span id="hour"> </span>:<span id="minute"> </span>
+          </p>
         </div>
       </header>
       <main>
         <div class="main-content">
           <h1 class="city-h1" id="city"></h1>
-          <h1 class="temp" id="temp-h1"></h1>
+          <h1 class="temp" id="temp-h1"></h1> <br /><br />
 
           <div class="conditions">
-            <p>
-              <span id="weather-condition"></span> <br />
+            <span class="weather-condition" id="weather-condition"
+              >clear sky
+            </span>
+            <div id="condition-icon">
+              <img
+                src="http://shecodesio-assets.s3.amazonaws.com/api/weather/icons/scattered-clouds-day.png"
+                alt="weather icon"
+                class="condition-icon"
+              />
+            </div> 
+            <div class="info">
               <span class="wind-speed" id="wind-speed">wind speed: </span>
-            </p>
+              <br />
+              <span class="humidity" id="humidity"> humidity: </span>
+            </div>
           </div>
         </div>
         <div class="main-background">

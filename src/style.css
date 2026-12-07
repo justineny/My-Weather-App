@@ -60,16 +60,32 @@ form {
 
 .main-content {
   text-align: center;
-  margin: 50px;
+  margin: 80px;
 }
 
 .conditions {
-  font-size: 25px;
-  margin-bottom: 100px;
+  font-size: 24px;
   letter-spacing: 1px;
 }
 
-.wind-speed {
+.conditions p {
+  margin: 42px 0 0 0;
+}
+
+.condition-icon {
+  width: 75px;
+  height: 75px;
+}
+
+.info {
+  background: #55638e;
+  border-radius: 10px;
+  width: 200px;
+  margin: 56px auto;
+}
+
+.wind-speed, .humidity {
+  padding-top: 40px;
   color: rgb(204, 202, 202);
   font-size: 20px;
   }
@@ -78,7 +94,7 @@ form {
   background: #55638e;
   border-radius: 15px;
   padding: 20px 40px;
-  margin: 100px auto;
+  margin: 125px auto;
   max-width: 350px;
   height: 200px;
 }
