@@ -42,14 +42,12 @@ form {
 }
 
 .city-h1 {
-  /* font-family: "DM Sans", sans-serif; */
-  font-size: 42px;
+  font-size: 56px;
   font-weight: 500;
 }
 
 .temp {
-  /* font-family: "DM Sans", sans-serif; */
-  font-size: 140px;
+  font-size: 120px;
   margin: 0 auto;
   font-weight: 200;
 }
