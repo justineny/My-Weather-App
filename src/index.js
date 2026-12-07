@@ -8,7 +8,6 @@ function updateWeather(response) {
   let windSpeed = document.querySelector("#wind-speed");
   let humidity = document.querySelector("#humidity");
   let icon = document.querySelector("#condition-icon");
-  
 
   cityName.innerHTML = response.data.city;
   mainTemp.innerHTML = Math.round(temperature) + "°";
@@ -21,7 +20,6 @@ function updateWeather(response) {
                 alt="weather icon"
                 class="condition-icon"
               />`;
-
 }
 
 function searchCity(city) {
@@ -100,3 +98,35 @@ minute.innerHTML = now.getMinutes();
 if (minute.innerHTML.length < 2) {
   minute.prepend("0");
 }
+
+
+function displayForecast() {
+  let forecast = document.querySelector("#forecast");
+  let days = ["Mon", "Tue", "Wed", "Thur", "Fri"];
+  let forecastHtml = "";
+  
+  days.forEach(function (day) {
+    forecastHtml = forecastHtml + `
+  <ul class="daily-forecast">
+    <li>
+      <span class="days" id="forecast-days">
+        ${day}
+      </span>
+      <div class="weather-emoji" id="forecast-emojis">
+        ⛅
+      </div>
+      <div class="div-temp">
+        <span id="forecast-high-temp">68° </span>
+        <span class="low" id="forecast-low-temp">
+          43°
+        </span>
+      </div>
+    </li>
+  </ul>
+`;
+  });
+
+  forecast.innerHTML = forecastHtml;
+}
+
+displayForecast();

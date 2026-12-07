@@ -4,7 +4,7 @@ body {
 
 .container {
   background: #495989;
-  max-width: 600px;
+  max-width: 700px;
   margin: 30px auto;
   padding: 30px;
   border-radius: 15px;
@@ -49,6 +49,7 @@ form {
 .city-h1 {
   font-size: 56px;
   font-weight: 500;
+  margin-bottom: 2px;
 }
 
 .temp {
@@ -80,22 +81,19 @@ form {
 .info {
   background: #55638e;
   border-radius: 10px;
+  padding: 10px;
   width: 200px;
-  margin: 56px auto;
+  margin: 30px auto;
 }
 
 .wind-speed, .humidity {
   padding-top: 40px;
-  color: rgb(204, 202, 202);
   font-size: 20px;
   }
 
 .main-background {
-  background: #55638e;
-  border-radius: 15px;
-  padding: 20px 40px;
-  margin: 125px auto;
-  max-width: 350px;
+  display: flex;
+  justify-content: center;
   height: 200px;
 }
 
@@ -103,38 +101,53 @@ ul {
   list-style: none;
   display: flex;
   padding: 0;
+  margin: 15px;
 }
 
 ul li {
-  font-size: 35px;
-  margin: 0 30px;
+  font-size: 30px;
+  margin: 20px;
+  text-align: center;
 }
 
 .days {
   font-size: 21px;
-  letter-spacing: 0.5px;
   color: rgb(204, 202, 202);
+  letter-spacing: 0.5px;
+  line-height: 2;
 }
 
 .weather-emoji {
-  font-size: 28px;
+  font-size: 24px;
+  line-height: 2;
 }
 
 .div-temp {
-  font-size: 28px;
+  font-size: 22px;
   padding: 16px 0 0 0;
 }
 
+.low {
+  color: rgb(204, 202, 202);
+}
+
+footer {
+  background: #2b3a5b;
+  padding: 25px;
+  border-radius: 10px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
 footer li {
-  margin: 0 16px;
-  padding: 5px;
+  margin: 0 auto;
   transition: all 200ms ease-in-out;
 }
 
 footer li div {
   font-size: 18px;
   color: rgb(204, 202, 202);
-  padding: 10px 0;
+  padding: 15px 0 0 0;
 }
 
 footer li:hover {
@@ -142,27 +155,18 @@ footer li:hover {
   opacity: 0.7;
 }
 
-footer a {
+.credits {
+  padding: 30px 5px 5px 5px;
+  text-align: center;
+}
+
+.credits a {
   text-decoration: none;
-  color: #abb7dd;
+  color: #b5bfe2;
   transition: all 200ms ease-in-out;
 }
 
 a:hover {
   text-decoration: underline;
   color: rgb(207, 215, 236);
-}
-
-.credits {
-  padding: 30px 5px 5px 5px;
-  text-align: center;
-}
-
-footer {
-  color: white;
-  background: #2b3a5b;
-  padding: 0 0 30px 0;
-  border-top: 1px solid #55638e;
-  border-radius: 10px;
-  justify-items: center;
 }

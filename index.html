@@ -33,7 +33,8 @@
       <main>
         <div class="main-content">
           <h1 class="city-h1" id="city"></h1>
-          <h1 class="temp" id="temp-h1"></h1> <br /><br />
+          <h1 class="temp" id="temp-h1"></h1>
+          <br /><br />
 
           <div class="conditions">
             <span class="weather-condition" id="weather-condition"
@@ -45,7 +46,7 @@
                 alt="weather icon"
                 class="condition-icon"
               />
-            </div> 
+            </div>
             <div class="info">
               <span class="wind-speed" id="wind-speed">wind speed: </span>
               <br />
@@ -53,30 +54,7 @@
             </div>
           </div>
         </div>
-        <div class="main-background">
-          <div>
-            <p>Daily Forecast</p>
-          </div>
-          <div>
-            <ul class="daily-forecast">
-              <li>
-                <span class="days">Sun</span>
-                <span class="weather-emoji">⛅</span>
-                <div class="div-temp">68°</div>
-              </li>
-              <li>
-                <span class="days">Mon</span>
-                <span class="weather-emoji">⛅</span>
-                <div class="div-temp">70°</div>
-              </li>
-              <li>
-                <span class="days">Tue</span>
-                <span class="weather-emoji">🌞</span>
-                <div class="div-temp">72°</div>
-              </li>
-            </ul>
-          </div>
-        </div>
+        <div class="main-background" id="forecast"></div>
       </main>
       <footer>
         <ul>
@@ -101,8 +79,9 @@
             <div>Cities</div>
           </li>
         </ul>
+      </footer>
 
-        <div class="credits">
+      <div class="credits">
           Coded by
           <a href="https://github.com/justineny" target="_blank"
             >Justine Yglesias</a
@@ -116,7 +95,6 @@
             >hosted on Netlify</a
           >
         </div>
-      </footer>
     </div>
 
     <script src="src/index.js"></script>
