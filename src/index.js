@@ -20,6 +20,8 @@ function updateWeather(response) {
                 alt="weather icon"
                 class="condition-icon"
               />`;
+
+  getForecast(response.data.city);
 }
 
 function searchCity(city) {
@@ -99,21 +101,32 @@ if (minute.innerHTML.length < 2) {
   minute.prepend("0");
 }
 
+function getForecast(city) {
+  let apiKey = "53dc930b6oadb40e7f859b99et023980";
+  let apiUrl = `https://api.shecodes.io/weather/v1/forecast?query=${city}&key=${apiKey}`;
 
-function displayForecast() {
+  axios.get(apiUrl).then(displayForecast);
+  console.log(apiUrl);
+}
+
+function displayForecast(response) {
+  console.log(response.data);
+
   let forecast = document.querySelector("#forecast");
   let days = ["Mon", "Tue", "Wed", "Thur", "Fri"];
   let forecastHtml = "";
-  
+
   days.forEach(function (day) {
-    forecastHtml = forecastHtml + `
+    forecastHtml =
+      forecastHtml +
+      `
   <ul class="daily-forecast">
     <li>
       <span class="days" id="forecast-days">
         ${day}
       </span>
       <div class="weather-emoji" id="forecast-emojis">
-        ⛅
+        icon
       </div>
       <div class="div-temp">
         <span id="forecast-high-temp">68° </span>
@@ -128,5 +141,3 @@ function displayForecast() {
 
   forecast.innerHTML = forecastHtml;
 }
-
-displayForecast();
