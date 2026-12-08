@@ -101,9 +101,16 @@ if (minute.innerHTML.length < 2) {
   minute.prepend("0");
 }
 
+function formatDay(timestamp) {
+  let date = new Date(timestamp * 1000);
+  let days = ["Sun", "Mon", "Tue", "Wed", "Thur", "Fri", "Sat"];
+
+  return days[date.getDay()];
+}
+
 function getForecast(city) {
   let apiKey = "53dc930b6oadb40e7f859b99et023980";
-  let apiUrl = `https://api.shecodes.io/weather/v1/forecast?query=${city}&key=${apiKey}`;
+  let apiUrl = `https://api.shecodes.io/weather/v1/forecast?query=${city}&key=${apiKey}&units=imperial`;
 
   axios.get(apiUrl).then(displayForecast);
   console.log(apiUrl);
@@ -113,30 +120,31 @@ function displayForecast(response) {
   console.log(response.data);
 
   let forecast = document.querySelector("#forecast");
-  let days = ["Mon", "Tue", "Wed", "Thur", "Fri"];
   let forecastHtml = "";
 
-  days.forEach(function (day) {
-    forecastHtml =
-      forecastHtml +
-      `
+  response.data.daily.forEach(function (day, index) {
+    if (index < 5) {
+      forecastHtml =
+        forecastHtml +
+        `
   <ul class="daily-forecast">
     <li>
       <span class="days" id="forecast-days">
-        ${day}
+        ${formatDay(day.time)}
       </span>
-      <div class="weather-emoji" id="forecast-emojis">
-        icon
+      <div id="forecast-emojis">
+       <img src="${day.condition.icon_url}" class="weather-emoji"/>
       </div>
       <div class="div-temp">
-        <span id="forecast-high-temp">68° </span>
+        <span id="forecast-high-temp">${Math.round(day.temperature.maximum)}° </span>
         <span class="low" id="forecast-low-temp">
-          43°
+          ${Math.round(day.temperature.minimum)}°
         </span>
       </div>
     </li>
   </ul>
 `;
+    }
   });
 
   forecast.innerHTML = forecastHtml;
